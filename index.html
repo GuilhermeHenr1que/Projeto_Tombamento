@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <form action="/login" method="POST">
+            <h2>acessar conta</h2>
+            
+            <div class="input-group">
+                <label for="login-conta">LOGIN</label>
+                <input type="Login" id="Login" name="login_usuario" placeholder="Seu login:">
+            </div>
+
+            <div class="input-group">
+                <label for="password">SENHA</label>
+                <input type="password" id="password" name="password_usuario" required placeholder="*********">
+            </div>
+
+
+            <button type="submit">ENTRAR</button>
+
+        </form>
+    </div>
+</body>
+</html>
